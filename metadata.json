@@ -1,0 +1,6 @@
+{
+  "name": "Calendar & Budget",
+  "description": "An offline-first Android application integrating calendar, daily reminders, budgeting, transaction tracking, preset categories dropdown, and a widget for quick access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

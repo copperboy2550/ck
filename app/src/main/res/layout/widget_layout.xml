@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/widget_bg"
+    android:gravity="center_vertical">
+
+    <textView
+        android:id="@+id/widget_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plan &amp; Spend Tracker"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <view
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="8dp"
+        android:background="#40FFFFFF" />
+
+    <textView
+        android:id="@+id/widget_tasks_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Today's Reminders: Loading..."
+        android:textColor="#E0E0E0"
+        android:textSize="13sp" />
+
+    <textView
+        android:id="@+id/widget_budget_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Today's Spending: Loading..."
+        android:textColor="#E0E0E0"
+        android:textSize="13sp" />
+
+    <linearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="end">
+
+        <button
+            android:id="@+id/widget_open_button"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="Open App"
+            android:textColor="#121212"
+            android:background="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+    </linearLayout>
+
+</linearLayout>
